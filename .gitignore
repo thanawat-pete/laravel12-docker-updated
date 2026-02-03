@@ -1,0 +1,14 @@
+# MySQL data (DO NOT COMMIT)
+mysql/data/
+
+# Redis data
+redis/data/
+
+# Laravel
+src/vendor/
+src/node_modules/
+src/.env
+
+# OS
+.DS_Store
+Thumbs.db
